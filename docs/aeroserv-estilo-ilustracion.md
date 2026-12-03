@@ -18,3 +18,20 @@ PALETTE (strict): steel blue, navy blue, muted olive and sage green, aluminium g
 NO lettering, logos, watermarks or text of any kind.
 
 LESS REALISM, MORE INDUSTRIAL ILLUSTRATION.
+
+---
+
+## Tamaños de imagen — Maqueta web Aeroserv Academy
+
+Fuente: artifact "Maqueta web Aeroserv Academy" (claude.ai/artifact/KH1irFijjqEtA58hahpRE6). Medidas en escritorio (contenedor 1200 px, 1152 px útiles); en móvil todas pasan a ancho completo. Las imágenes usan `object-fit: cover`, así que se recortan al hueco.
+
+| Página | Hueco (alt actual) | Tamaño en pantalla | Proporción Canva | Exportar (2x) |
+|---|---|---|---|---|
+| Inicio | Hero · "Equipo de montadores dentro de un fuselaje" | ~468 × 480 | 1:1 | 1000 × 1000 |
+| Inicio | Tarjetas de cursos (×3) | ~370 × 200 | 16:9 (recorte a 1,85:1) | 800 × 450 |
+| Inicio | Bloque oscuro · "Fuselaje en grada de montaje" | 360 × 320 | 5:4 | 800 × 640 |
+| Inicio | Imagen-texto · "Taller con paneles en bancadas" | ~568 × 380 | 3:2 | 1200 × 800 |
+| Inicio | § 05 "Yo empecé como tú" · "Interior de fuselaje" | ~468 × 220 | 2:1 | 1000 × 500 |
+| Curso Estructuras | Imagen ancha bajo § 01 | 1152 × 420 | 2:1 (recorte a 2,75:1) | 2300 × 840 |
+
+Los fondos decorativos (siluetas al 20-55 % de opacidad) y los logos no se tocan.
