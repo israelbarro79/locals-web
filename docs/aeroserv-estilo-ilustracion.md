@@ -35,3 +35,16 @@ Fuente: artifact "Maqueta web Aeroserv Academy" (claude.ai/artifact/KH1irFijjqEt
 | Curso Estructuras | Imagen ancha bajo § 01 | 1152 × 420 | 2:1 (recorte a 2,75:1) | 2300 × 840 |
 
 Los fondos decorativos (siluetas al 20-55 % de opacidad) y los logos no se tocan.
+
+---
+
+## Pendientes (fotos 4–7 de la maqueta) — líneas ESCENA/ELIMINAR
+
+Fotos de referencia ya subidas a Canva (uploads): MAHcvmiVEjo, MAHcvv47wbc, MAHcvrguvcA, MAHcvqmrWrE.
+
+| Archivo destino | Hueco | Proporción | ESCENA / ELIMINAR |
+|---|---|---|---|
+| `aeroserv-ilustracion-remachado-panel.jpg` | Tarjeta curso Estructuras + ficha del curso | 16:9 | ESCENA: a technician in a dark t-shirt, seen in profile, working with a hand tool on a large sage-green and pale grey fuselage skin panel with a vertical row of oval window cut-outs, green tooling on the left. ELIMINAR: labels and markings; keep the face simplified, partly hidden by hair. |
+| `aeroserv-ilustracion-suelo-fuselaje.jpg` | Tarjeta curso 2 | 16:9 | ESCENA: two technicians sitting on the floor grid of a fuselage, one in a black t-shirt holding a pneumatic tool, one in blue overalls with ear defenders and an orange pouch, hoses and a small blue box of parts, colleagues standing behind. ELIMINAR: the logo on the t-shirt, the glove brand, any labels; simplified faces. |
+| `aeroserv-ilustracion-cuaderna.jpg` | Tarjeta curso 3 | 16:9 | ESCENA: close-up of a curved olive-green fuselage frame (cuaderna) with round lightening holes and a few brackets, mounted on green tooling. ELIMINAR: all stickers, labels and markings. |
+| `aeroserv-ilustracion-cuadernas-interior.jpg` | § 05 "Yo empecé como tú" | 2:1 | ESCENA: looking up into an empty fuselage barrel, olive-green ring frames and stringers curving overhead into the distance, a few hanging white cables. ELIMINAR: any tags or labels. |
